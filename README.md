@@ -3,7 +3,7 @@
 **CSIS 4260: Special Topics in Data Analytics | Group 19**
 Christina Francke, Ibrahim Hanif, Anmol Kaur
 
-**Live dashboard:** [add the link here after deploying]
+**Live dashboard:** https://surgerydelayprediction.streamlit.app/
 
 ---
 
